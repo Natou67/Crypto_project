@@ -1,0 +1,35 @@
+# Ignore virtual environments
+venv/
+ENV/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore large model files
+*.joblib
+*.pkl
+
+# Ignore images
+*.png
+*.jpg
+*.jpeg
+
+# Ignore MongoDB / training data folders
+sample_training/
+
+# Ignore bash history accidentally inside project
+.bash_history
+
+# Ignore docker-compose logs
+*.log
+
+# Ignore VSCode settings
+.vscode/
+
+# Ignore OS files
+.DS_Store
